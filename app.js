@@ -77,7 +77,7 @@ app.listen(PORT, '0.0.0.0', () => {
   console.log('Servidor listo en el puerto', PORT);
 
   // Auto-ping cada 12 minutos (720,000 ms) para mantener Render activo
-  const RENDER_URL = 'https://cliente-peru-api.onrender.com/ping'; // <-- Cambia esto por tu URL de Render
+  const RENDER_URL = 'https://api-chocochoco.onrender.com/ping'; // <-- Cambia esto por tu URL de Render
 
   setInterval(() => {
     https.get(RENDER_URL, (res) => {
